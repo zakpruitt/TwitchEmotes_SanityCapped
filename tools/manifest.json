@@ -1,5 +1,5 @@
 {
-  "count": 23,
+  "count": 24,
   "emotes": [
     {
       "name": "scBasedPi",
@@ -47,6 +47,13 @@
       "name": "scGoldenABEar",
       "file": "scGoldenABEar.tga",
       "source": "scGoldenABEar.png",
+      "animated": false,
+      "aliases": []
+    },
+    {
+      "name": "scHereItComes",
+      "file": "scHereItComes.tga",
+      "source": "scHereItComes.png",
       "animated": false,
       "aliases": []
     },
